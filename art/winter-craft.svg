@@ -11,7 +11,14 @@
 .pct{animation:fade .6s ease-out both}
 @keyframes grow{from{transform:scaleX(0)}}
 @keyframes fade{from{opacity:0}}
-@media (prefers-reduced-motion:reduce){.bar,.pct{animation:none}}
+.fall{animation:fall-c 10s linear infinite}
+.sway{transform-box:fill-box;transform-origin:center;animation:sway-a 5s ease-in-out infinite alternate}
+.b{animation-name:sway-b}.c{animation-name:sway-c}
+@keyframes fall-c{0%{transform:translateY(0);opacity:0}6%{opacity:.9}92%{transform:translateY(210px);opacity:.9}100%{transform:translateY(210px);opacity:0}}
+@keyframes sway-a{from{transform:translateX(-9px) rotate(-35deg)}to{transform:translateX(9px) rotate(35deg)}}
+@keyframes sway-b{from{transform:translateX(13px) rotate(50deg)}to{transform:translateX(-13px) rotate(-50deg)}}
+@keyframes sway-c{from{transform:translateX(-4px)}to{transform:translateX(4px)}}
+@media (prefers-reduced-motion:reduce){.bar,.pct{animation:none}.fall,.sway{animation-play-state:paused}}
 </style>
 <rect width="100%" height="100%" rx="10" fill="#0d1117"/>
 <g font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,Liberation Mono,monospace" font-size="14.0">
@@ -43,4 +50,12 @@
 <text x="18.0 26.6 35.2 43.8 52.4 61.0 69.6 78.2 86.8 95.4 104.0 112.6 121.2 129.8 138.4 147.0 155.6 164.2 172.8 181.4 190.0 198.6 207.2 215.8 224.4 233.0 241.6 250.2 258.8 267.4 276.0 284.6 293.2 301.8 310.4 319.0 327.6 336.2 344.8 353.4 362.0 370.6 379.2 387.8 396.4 405.0 413.6 422.2 430.8 439.4 448.0 456.6 465.2 473.8 482.4 491.0 499.6 508.2 516.8 525.4 534.0 542.6 551.2 559.8 568.4 577.0 585.6 594.2 602.8 611.4 620.0 628.6 637.2 645.8 654.4 663.0 671.6 680.2 688.8 697.4 706.0 714.6 723.2 731.8 740.4 749.0 757.6 766.2" y="183.6" fill="#a9c4da" class="pct" style="animation-delay:1.85s" xml:space="preserve">                                                                                  0.2%  </text>
 <text x="18.0 26.6 35.2 43.8 52.4 61.0 69.6 78.2 86.8 95.4 104.0 112.6 121.2 129.8 138.4 147.0 155.6 164.2 172.8 181.4 190.0 198.6 207.2 215.8 224.4 233.0 241.6 250.2 258.8 267.4 276.0 284.6 293.2 301.8 310.4 319.0 327.6 336.2 344.8 353.4 362.0 370.6 379.2 387.8 396.4 405.0 413.6 422.2 430.8 439.4 448.0 456.6 465.2 473.8 482.4 491.0 499.6 508.2 516.8 525.4 534.0 542.6 551.2 559.8 568.4 577.0 585.6 594.2 602.8 611.4 620.0 628.6 637.2 645.8 654.4 663.0 671.6 680.2 688.8 697.4 706.0 714.6 723.2 731.8 740.4 749.0 757.6 766.2" y="200.6" fill="#dfeeff" opacity="0.6" xml:space="preserve">     ❅               ❆                 ❆                 ❅                 ❆            </text>
 <text x="18.0 26.6 35.2 43.8 52.4 61.0 69.6 78.2 86.8 95.4 104.0 112.6 121.2 129.8 138.4 147.0 155.6 164.2 172.8 181.4 190.0 198.6 207.2 215.8 224.4 233.0 241.6 250.2 258.8 267.4 276.0 284.6 293.2 301.8 310.4 319.0 327.6 336.2 344.8 353.4 362.0 370.6 379.2 387.8 396.4 405.0 413.6 422.2 430.8 439.4 448.0 456.6 465.2 473.8 482.4 491.0 499.6 508.2 516.8 525.4 534.0 542.6 551.2 559.8 568.4 577.0 585.6 594.2 602.8 611.4 620.0 628.6 637.2 645.8 654.4 663.0 671.6 680.2 688.8 697.4 706.0 714.6 723.2 731.8 740.4 749.0 757.6 766.2" y="217.6" fill="#aebfd0" opacity="0.8" xml:space="preserve">▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔</text>
+<g class="fall" style="animation-duration:12.5s;animation-delay:-7.5s"><text x="121.2" y="-6" fill="#f2f8ff" class="sway" style="animation-duration:4.5s;animation-delay:-3.8s">❄</text></g>
+<g class="fall" style="animation-duration:14.7s;animation-delay:-11.5s"><text x="714.6" y="-6" fill="#dfeeff" class="sway c" style="animation-duration:5.0s;animation-delay:-4.0s">·</text></g>
+<g class="fall" style="animation-duration:10.8s;animation-delay:-2.9s"><text x="620.0" y="-6" fill="#f2f8ff" class="sway b" style="animation-duration:4.1s;animation-delay:-2.3s">❄</text></g>
+<g class="fall" style="animation-duration:14.0s;animation-delay:-3.9s"><text x="473.8" y="-6" fill="#f2f8ff" class="sway c" style="animation-duration:4.9s;animation-delay:-0.4s">·</text></g>
+<g class="fall" style="animation-duration:9.5s;animation-delay:-8.9s"><text x="568.4" y="-6" fill="#f2f8ff" class="sway" style="animation-duration:5.6s;animation-delay:-5.2s">❅</text></g>
+<g class="fall" style="animation-duration:13.2s;animation-delay:-8.4s"><text x="215.8" y="-6" fill="#dfeeff" class="sway c" style="animation-duration:3.7s;animation-delay:-3.1s">·</text></g>
+<g class="fall" style="animation-duration:12.3s;animation-delay:-2.0s"><text x="387.8" y="-6" fill="#a9c4da" class="sway" style="animation-duration:3.7s;animation-delay:-0.8s">❆</text></g>
+<g class="fall" style="animation-duration:12.8s;animation-delay:-9.9s"><text x="181.4" y="-6" fill="#a9c4da" class="sway b" style="animation-duration:5.6s;animation-delay:-1.8s">❅</text></g>
 </g></svg>
